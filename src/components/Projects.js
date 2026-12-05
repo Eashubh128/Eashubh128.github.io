@@ -23,7 +23,11 @@ function ProjectCard({ project, index }) {
               alt={project.title}
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-              className="object-cover"
+              className={
+                project.imageFit === 'contain'
+                  ? 'object-contain p-6'
+                  : 'object-cover'
+              }
               unoptimized
             />
           ) : (
@@ -109,7 +113,13 @@ export default function Projects() {
         </div>
 
         {/* Project Grid */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div
+          className={
+            projectsData.projects.length === 2
+              ? 'grid sm:grid-cols-2 gap-6 max-w-4xl'
+              : 'grid sm:grid-cols-2 lg:grid-cols-3 gap-6'
+          }
+        >
           {projectsData.projects.map((project, i) => (
             <ProjectCard key={project.title} project={project} index={i} />
           ))}

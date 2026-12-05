@@ -1,13 +1,5 @@
 [
   {
-    "title": "Sipnudge",
-    "description": "Standalone IoT wellness mobile application communicating with smart bottles via BLE to measure, track, and synchronize liquid intake volumes in real time. Features smart Google Calendar-synced alert schedules and an offline-first transaction reconciliation engine.",
-    "tags": ["Flutter", "Kotlin", "Android SDK", "Bluetooth LE", "Google Calendar API", "Offline Caching"],
-    "github": "https://github.com/Eashubh128",
-    "demo": "https://github.com/Eashubh128",
-    "featured": true
-  },
-  {
     "title": "KamraKhojo",
     "description": "Local room finder for Srinagar Garhwal. A modern, fast, and user-friendly mobile application built to connect property owners with potential tenants seamlessly using location-based discovery.",
     "tags": ["Flutter", "Dart", "Supabase", "Google Maps"],
@@ -15,6 +7,15 @@
     "demo": "https://kamrakhojo.vercel.app/",
     "livePreview": "https://kamrakhojo.vercel.app/",
     "image": "https://thumbnail.ws/get/thumbnail/?apikey=ab45a17344aa033247137cf2d457fc39abcd7e16a464&url=kamrakhojo.vercel.app%2F%3FdisplayInitialLoader%3Dfalse&width=800&mobile=false&delay=8000",
-    "featured": false
+    "featured": true
+  },
+  {
+    "title": "Dev Options Shortcut",
+    "description": "Lightweight Android utility built with Kotlin and Jetpack Compose (Material 3) for instant one-tap access to Wireless Debugging, Developer Options, About Phone, and Accessibility. Includes a draggable floating overlay service, Quick Settings tile, and launcher app shortcuts.",
+    "tags": ["Kotlin", "Jetpack Compose", "Android SDK", "Material 3", "Foreground Service"],
+    "github": "https://github.com/Eashubh128/debugging_menu_shortcut",
+    "image": "https://raw.githubusercontent.com/Eashubh128/debugging_menu_shortcut/main/app_icon.png",
+    "imageFit": "contain",
+    "featured": true
   }
 ]
